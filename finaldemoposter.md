@@ -36,7 +36,8 @@
   * Number of classes and # lines of JavaScript code
   * Some infos on the contributions of each of the team members including the number of hours worked.
   * Other stats that you think are important
-  * [Only talk about 1-2 important metrics during the presentation. We will read the others!]
+  * [Only talk about 1-2 important metrics during the presentation. We will read the others!] 
+* Use of AI - How did you use AI in the project? List all tools, use cases, patterns etc. How did you use alltogether.ai in particular?
 * Learning Experience (What did you learn? What did you like? What did you dislike? How does this experience transfer to your professional life?)
 * Live demo (of the software) (around 1:30 minute) [YouTube video as a backup]
 
